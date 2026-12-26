@@ -1,0 +1,545 @@
+[
+  {
+    "schemaVersion": "0.1.0",
+    "code": "USO",
+    "title": "Utilizarea Sistemelor de Operare",
+    "credits": 4,
+    "gradingType": "points",
+    "includeInAverage": true,
+    "passThresholdHundredths": 500,
+    "totalCapHundredths": 1000,
+    "finalRounding": "half_up_if_passed",
+    "gates": [
+      {
+        "id": "gate_parcurs",
+        "label": "Parcurs minim pentru examenul final",
+        "scope": "coursework",
+        "minHundredths": 250,
+        "blocks": [
+          "final"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "id": "parcurs",
+        "name": "Parcurs",
+        "items": [
+          {
+            "id": "lab",
+            "name": "Prezență laborator (12)",
+            "kind": "required",
+            "pool": {
+              "totalHundredths": 50,
+              "units": 12
+            }
+          },
+          {
+            "id": "mid_practical",
+            "name": "Examen practic mijloc semestru",
+            "kind": "required",
+            "maxHundredths": 480,
+            "capHundredths": 400
+          },
+          {
+            "id": "hw",
+            "name": "Teme (4)",
+            "kind": "required",
+            "maxHundredths": 120,
+            "capHundredths": 100
+          },
+          {
+            "id": "lucrare_1",
+            "name": "Lucrare curs 1",
+            "kind": "required",
+            "maxHundredths": 10
+          },
+          {
+            "id": "lucrare_2",
+            "name": "Lucrare curs 2",
+            "kind": "required",
+            "maxHundredths": 20
+          },
+          {
+            "id": "lucrare_3",
+            "name": "Lucrare curs 3",
+            "kind": "required",
+            "maxHundredths": 20
+          }
+        ]
+      },
+      {
+        "id": "final",
+        "name": "Examene finale",
+        "items": [
+          {
+            "id": "final_quiz",
+            "name": "Examen grilă final",
+            "kind": "required",
+            "maxHundredths": 250
+          },
+          {
+            "id": "final_practical",
+            "name": "Examen practic final",
+            "kind": "required",
+            "maxHundredths": 250
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": "0.1.0",
+    "code": "PCLP",
+    "title": "Programarea Calculatoarelor și Limbaje de Programare",
+    "credits": 5,
+    "gradingType": "points",
+    "includeInAverage": true,
+    "passThresholdHundredths": 500,
+    "totalCapHundredths": null,
+    "finalRounding": "half_up_if_passed",
+    "gates": [
+      {
+        "id": "gate_parcurs",
+        "label": "Parcurs minim pentru examenul final",
+        "scope": "coursework",
+        "minHundredths": 250,
+        "blocks": [
+          "final"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "id": "parcurs",
+        "name": "Parcurs",
+        "items": [
+          {
+            "id": "tema_1",
+            "name": "Temă 1",
+            "kind": "required",
+            "maxHundredths": 50
+          },
+          {
+            "id": "tema_2",
+            "name": "Temă 2",
+            "kind": "required",
+            "maxHundredths": 50
+          },
+          {
+            "id": "test_practic_1",
+            "name": "Test practic 1",
+            "kind": "required",
+            "maxHundredths": 100
+          },
+          {
+            "id": "test_practic_2",
+            "name": "Test practic 2",
+            "kind": "required",
+            "maxHundredths": 150
+          },
+          {
+            "id": "test_scris",
+            "name": "Test scris",
+            "kind": "required",
+            "maxHundredths": 150
+          }
+        ]
+      },
+      {
+        "id": "final",
+        "name": "Examen final",
+        "items": [
+          {
+            "id": "examen_final",
+            "name": "Examen final scris",
+            "kind": "required",
+            "maxHundredths": 500
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": "0.1.0",
+    "code": "PL",
+    "title": "Proiectare Logică",
+    "credits": 5,
+    "gradingType": "points",
+    "includeInAverage": true,
+    "passThresholdHundredths": 500,
+    "totalCapHundredths": null,
+    "finalRounding": "half_up_if_passed",
+    "gates": [
+      {
+        "id": "gate_parcurs",
+        "label": "Parcurs minim pentru examenul final",
+        "scope": "coursework",
+        "minHundredths": 250,
+        "blocks": [
+          "final"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "id": "parcurs",
+        "name": "Parcurs",
+        "items": [
+          {
+            "id": "prezenta_lab",
+            "name": "Prezență laborator (12)",
+            "kind": "required",
+            "pool": {
+              "totalHundredths": 50,
+              "units": 12
+            }
+          },
+          {
+            "id": "activitate_lab",
+            "name": "Activitate laborator (7)",
+            "kind": "required",
+            "pool": {
+              "totalHundredths": 50,
+              "units": 7
+            }
+          },
+          {
+            "id": "tema_1",
+            "name": "Temă 1",
+            "kind": "required",
+            "maxHundredths": 100
+          },
+          {
+            "id": "tema_2",
+            "name": "Temă 2",
+            "kind": "required",
+            "maxHundredths": 100
+          },
+          {
+            "id": "test_1",
+            "name": "Test 1",
+            "kind": "required",
+            "maxHundredths": 100
+          },
+          {
+            "id": "test_2",
+            "name": "Test 2",
+            "kind": "required",
+            "maxHundredths": 100
+          },
+          {
+            "id": "chestionar",
+            "name": "Bonus chestionar",
+            "kind": "bonus",
+            "maxHundredths": 25
+          }
+        ],
+        "capHundredths": 500
+      },
+      {
+        "id": "final",
+        "name": "Examen final",
+        "items": [
+          {
+            "id": "examen_final",
+            "name": "Examen final",
+            "kind": "required",
+            "maxHundredths": 500
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": "0.1.0",
+    "code": "ALGAED",
+    "title": "Algebră Liniară, Geometrie Analitică și Ecuații Diferențiale",
+    "credits": 5,
+    "gradingType": "points",
+    "includeInAverage": true,
+    "passThresholdHundredths": 500,
+    "totalCapHundredths": null,
+    "finalRounding": "half_up_if_passed",
+    "gates": [],
+    "groups": [
+      {
+        "id": "seminar",
+        "name": "Activitate seminar",
+        "items": [
+          {
+            "id": "test_seminar",
+            "name": "Test seminar",
+            "kind": "required",
+            "maxHundredths": 50
+          },
+          {
+            "id": "iesiri",
+            "name": "Ieșiri la seminar (0.1p/ieșire)",
+            "kind": "required",
+            "maxHundredths": 100
+          }
+        ],
+        "capHundredths": 100
+      },
+      {
+        "id": "evaluari",
+        "name": "Evaluări",
+        "items": [
+          {
+            "id": "partial",
+            "name": "Parțial",
+            "kind": "required",
+            "maxHundredths": 400
+          },
+          {
+            "id": "examen_final",
+            "name": "Examen final",
+            "kind": "required",
+            "maxHundredths": 500
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": "0.1.0",
+    "code": "AMat",
+    "title": "Analiză Matematică",
+    "credits": 5,
+    "gradingType": "points",
+    "includeInAverage": true,
+    "passThresholdHundredths": 500,
+    "totalCapHundredths": null,
+    "finalRounding": "half_up_if_passed",
+    "gates": [],
+    "groups": [
+      {
+        "id": "seminar",
+        "name": "Activitate seminar",
+        "items": [
+          {
+            "id": "test_seminar",
+            "name": "Test seminar",
+            "kind": "required",
+            "maxHundredths": 50
+          },
+          {
+            "id": "activitate",
+            "name": "Activitate seminar (12 × 0.1p)",
+            "kind": "required",
+            "pool": {
+              "totalHundredths": 120,
+              "units": 12
+            }
+          }
+        ],
+        "capHundredths": 100
+      },
+      {
+        "id": "evaluari",
+        "name": "Evaluări",
+        "items": [
+          {
+            "id": "partial",
+            "name": "Parțial",
+            "kind": "required",
+            "maxHundredths": 400
+          },
+          {
+            "id": "examen_final",
+            "name": "Examen final",
+            "kind": "required",
+            "maxHundredths": 500
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": "0.1.0",
+    "code": "PsihEd",
+    "title": "Psihologia Educației",
+    "credits": 5,
+    "gradingType": "points",
+    "includeInAverage": true,
+    "passThresholdHundredths": 500,
+    "totalCapHundredths": 1000,
+    "finalRounding": "half_up_if_passed",
+    "gates": [],
+    "groups": [
+      {
+        "id": "seminar",
+        "name": "Seminar",
+        "items": [
+          {
+            "id": "prezenta_seminar",
+            "name": "Prezență seminar (13 × 0.3p)",
+            "kind": "required",
+            "capHundredths": 300,
+            "pool": {
+              "totalHundredths": 390,
+              "units": 13
+            }
+          },
+          {
+            "id": "portofoliu",
+            "name": "Portofoliu final",
+            "kind": "required",
+            "maxHundredths": 300
+          }
+        ]
+      },
+      {
+        "id": "examen",
+        "name": "Examen",
+        "items": [
+          {
+            "id": "examen_final",
+            "name": "Examen final",
+            "kind": "required",
+            "maxHundredths": 400
+          }
+        ]
+      },
+      {
+        "id": "bonus_curs",
+        "name": "Bonus prezență curs",
+        "items": [
+          {
+            "id": "prezenta_curs",
+            "name": "Prezență curs (13 × 0.2p)",
+            "kind": "bonus",
+            "pool": {
+              "totalHundredths": 260,
+              "units": 13
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": "0.1.0",
+    "code": "TC",
+    "title": "Tehnici de Comunicare",
+    "credits": 3,
+    "gradingType": "points",
+    "includeInAverage": true,
+    "passThresholdHundredths": 500,
+    "totalCapHundredths": null,
+    "finalRounding": "half_up_if_passed",
+    "gates": [],
+    "groups": [
+      {
+        "id": "seminar",
+        "name": "Seminar",
+        "items": [
+          {
+            "id": "prezentare",
+            "name": "Prezentare companie",
+            "kind": "required",
+            "maxHundredths": 400
+          },
+          {
+            "id": "test",
+            "name": "Test",
+            "kind": "required",
+            "maxHundredths": 200
+          },
+          {
+            "id": "discurs",
+            "name": "Discurs",
+            "kind": "required",
+            "maxHundredths": 100
+          },
+          {
+            "id": "activitate",
+            "name": "Activitate seminar (7)",
+            "kind": "required",
+            "pool": {
+              "totalHundredths": 100,
+              "units": 7
+            }
+          }
+        ]
+      },
+      {
+        "id": "final",
+        "name": "Examen final",
+        "items": [
+          {
+            "id": "examen_final",
+            "name": "Examen final",
+            "kind": "required",
+            "maxHundredths": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": "0.1.0",
+    "code": "Engl",
+    "title": "Comunicare în Engleză",
+    "credits": 2,
+    "gradingType": "points",
+    "includeInAverage": true,
+    "passThresholdHundredths": 500,
+    "totalCapHundredths": null,
+    "finalRounding": "half_up_if_passed",
+    "gates": [],
+    "groups": [
+      {
+        "id": "evaluari",
+        "name": "Evaluări",
+        "items": [
+          {
+            "id": "partial",
+            "name": "Parțial",
+            "kind": "required",
+            "maxHundredths": 500
+          },
+          {
+            "id": "examen_final",
+            "name": "Examen final",
+            "kind": "required",
+            "maxHundredths": 500
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": "0.1.0",
+    "code": "Sport",
+    "title": "Educație Fizică",
+    "credits": 1,
+    "gradingType": "binary",
+    "includeInAverage": false,
+    "passThresholdHundredths": 500,
+    "totalCapHundredths": null,
+    "finalRounding": "none",
+    "gates": [],
+    "groups": [
+      {
+        "id": "criterii",
+        "name": "Criterii admitere",
+        "items": [
+          {
+            "id": "prezente",
+            "name": "Prezențe (minim 5/7)",
+            "kind": "required",
+            "maxHundredths": 0
+          },
+          {
+            "id": "probe",
+            "name": "Probe (2)",
+            "kind": "required",
+            "maxHundredths": 0
+          }
+        ]
+      }
+    ]
+  }
+]
