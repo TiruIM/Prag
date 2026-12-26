@@ -1,0 +1,24 @@
+# Dependențe
+node_modules/
+
+# Build / cache
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Secrete și configurări locale
+.env
+.env.*
+.claude/settings.local.json
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Log-uri
+*.log
+npm-debug.log*
