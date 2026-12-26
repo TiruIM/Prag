@@ -1,0 +1,244 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://prag.local/schemas/course-template.schema.json",
+  "title": "CourseTemplate",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "code",
+    "title",
+    "credits",
+    "gradingType",
+    "includeInAverage",
+    "passThresholdHundredths",
+    "finalRounding",
+    "gates",
+    "groups"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "0.1.0"
+    },
+    "code": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 24
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "credits": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 30
+    },
+    "gradingType": {
+      "type": "string",
+      "enum": [
+        "points",
+        "binary"
+      ]
+    },
+    "includeInAverage": {
+      "type": "boolean"
+    },
+    "passThresholdHundredths": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000
+    },
+    "totalCapHundredths": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 2000
+    },
+    "finalRounding": {
+      "type": "string",
+      "enum": [
+        "half_up_if_passed",
+        "none"
+      ]
+    },
+    "gates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "scope",
+          "minHundredths",
+          "blocks"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "coursework",
+              "group"
+            ]
+          },
+          "groupId": {
+            "type": "string"
+          },
+          "minHundredths": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "blocks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "if": {
+          "properties": {
+            "scope": {
+              "const": "group"
+            }
+          },
+          "required": [
+            "scope"
+          ]
+        },
+        "then": {
+          "required": [
+            "groupId"
+          ]
+        }
+      }
+    },
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "items"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "capHundredths": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "name",
+                "kind"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "required",
+                    "optional",
+                    "bonus"
+                  ]
+                },
+                "maxHundredths": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "capHundredths": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "pool": {
+                  "type": "object",
+                  "required": [
+                    "totalHundredths",
+                    "units"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "totalHundredths": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "units": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  }
+                }
+              },
+              "oneOf": [
+                {
+                  "required": [
+                    "maxHundredths"
+                  ]
+                },
+                {
+                  "required": [
+                    "pool"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "gradingType": {
+            "const": "binary"
+          }
+        },
+        "required": [
+          "gradingType"
+        ]
+      },
+      "then": {
+        "properties": {
+          "includeInAverage": {
+            "const": false
+          }
+        }
+      }
+    }
+  ]
+}

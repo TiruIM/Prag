@@ -1,0 +1,97 @@
+Utilizarea Sistemelor de Operare (USO) - 4 credite
+
+	0.5 puncte - laborator (12 laboratoare)
+	4 puncte - examen practic la mijlocul semestrului - din primele 9 laboratoare - 6 subiecte *4 ex = 24 ex / 0.2 puncte -> total: 4.80 (se trunchiaza la 4 puncte)
+	1 punct - teme (4 teme) - maxim 1.2, se truncheaza la 1
+		0.1 puncte - tema 0
+		0.2 puncte - tema 1
+		0.4 puncte - tema 2
+		0.5 puncte - tema 3
+	0.5 puncte - lucrări de curs (3 lucrări)
+		0.1 puncte - lucrare 1
+		0.2 puncte - lucrare 2
+		0.2 puncte - lucrare 3
+	2.5 puncte - examen grilă ﬁinal (sesiune)
+	2.5 puncte - examen practic ﬁinal (sesiune) - din toate laboratoarele
+	total - 11 puncte (se trunchiaza pana la 10)
+	pentru promovare - 5 puncte
+	pentru intrarea in examenul final minim - 2.5 puncte
+
+Programarea Calculatoarelor si Limbaje de Programare (PCLP) - 5 credite
+
+	Parcurs: 5p
+		Teme de casă: 1p
+			0.5 - tema 1
+			0.5 - tema 2
+		Teste practice: 2.5p
+			1 - test 1
+			1.5 - test 2
+		Test scris: 1.5p
+	Examen final scris: 5p
+	total - 10p
+	pentru promovare - 5 puncte
+	pentru intrare in examen final minim - 2.5p
+
+Proiectare Logica (PL) - 5 credite
+
+	5p - parcurs
+		0.5 puncte - prezenta laborator (12 laboratoare)
+		0.5 puncte - activitate laborator (7 activitati) 
+		2 puncte - teme (2 teme)
+			1 punct - tema 1
+			1 punct - tema 2
+		2 puncte - teste (2 teste)
+			1 punct - test 1
+			1 punct - test 2
+	5 puncte - examen final
+	total - 10 puncte
+	bonus - 0.25 puncte pentru completarea unui chestionar (punctajul se adauga doar ca completare la punctajul din parcurs - fara examen final). (ex. studentul are 4.9p din parcurs si a primit punctajul bonus de 0.25 => are 5p pe parcurs)
+	pentru intrare in examen final minim - 2.5p
+
+Algebra Liniara, Geometrie Analitica si Ecuatii Diferentiale (ALGAED) - 5 credite
+
+	1p - activitate seminar (tot ce este peste se trunchiaza)
+		0.5 p - test
+		0.1 p / iesire 
+	4p - partial
+	5p - examen final
+	total: 10p
+
+Analiza Matematica (AMat) - 5 credite
+
+        1p - activitate seminar (tot ce este peste se plafoneaza la 1p)
+                0.5 p - test
+                0.1 p / activitate la seminar (12 seminarii in total)
+        4p - partial
+        5p - examen final
+	total: 10p
+
+Psihologia Educatiei (Psih. Ed.) - 5 credite
+
+	6p - seminar
+		3p - prezenta (13 seminarii * 0.3p) - se trunchiaza
+		3p - portofoliu final
+	4p - examen finaf
+	puncte bonus: 2.6p doar pe prezenta cursuri (13 cursuri * 0.2p) - nu au vreo interferenta cu celelalte punctaje
+	total: 12.6 (se palfoneaza la cel mult 10)
+
+Tehnici de Comunicare (TC) - 3 credite
+
+	8p - seminar
+		4p - prezentare companie
+		2p - test
+		1p - discurs
+		1p - activitate seminar (7 seminarii)
+	2p - examen final
+	total: 10p
+
+Comunicare in Engleza (Engl.) - 2 credite
+
+	5p - partial
+	5p - examen final
+	total: 10p
+
+Educatie Fizica (sport) - 1 credit
+
+	Admis/ respins
+	criterii admis - 5 prezente / 7 + 2 probe date
